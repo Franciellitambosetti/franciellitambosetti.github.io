@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Francielli Tambosetti Advogada</title>
+<meta name="description" content="Francielli Tambosetti, advogada OAB/SC 77.010, Balneário Camboriú/SC. Boletim jurídico diário sobre legislação, STF, STJ, tributário, família, sucessões e direito empresarial.">
+<link rel="icon" href="marca.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal e elegante, como papel timbrado de escritório
+   IDEA a folha timbrada da advogada transformada em boletim diário impresso
+   PICTURE a logomarca do diamante em destaque, com filetes dourados como no timbre
+   COLOUR branco, tinta sépia escura, dourado #C49B40 (filetes) e bronze #75561c (texto)
+   TYPE EB Garamond (títulos e versaletes) + Palatino Linotype (corpo, como nas petições)
+   LAYOUT timbre centralizado; boletim com matéria principal larga e coluna de leituras ao lado; no celular tudo empilha */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15120d);--ink:light-dark(#2b2419,#ece4d4);--soft:light-dark(#5f5546,#b9ad97);--gold:#C49B40;--bronze:light-dark(#75561c,#d9b86a);--tint:light-dark(#faf6ee,#1d1913);--line:light-dark(#e6dcc6,#3a3224)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Palatino Linotype",Palatino,"Book Antiqua","EB Garamond",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"EB Garamond","Palatino Linotype",Palatino,serif;font-weight:500;color:var(--bronze);line-height:1.1;letter-spacing:-.01em;text-wrap:balance;margin:0}
+a{color:var(--bronze)}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(16px,4vw)}
+.sc{font-family:"EB Garamond",serif;font-variant:small-caps;letter-spacing:.08em}
+.rule{display:flex;align-items:center;gap:16px;color:var(--bronze)}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding-block:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--bronze)}
+.brand img{width:46px}
+.brand b{font:500 21px/1.1 "EB Garamond",serif}
+.brand small{display:block;font-size:14px;color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+nav a{text-decoration:none;color:var(--ink);font-size:16px;padding:10px 0;border-bottom:1px solid transparent}
+nav a:hover{border-color:var(--gold)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="marca.png" alt=""><span><b>Francielli Tambosetti</b><small>Advogada · OAB/SC 77.010</small></span></a>
+    <nav aria-label="Seções"><a href="#boletim">Boletim</a><a href="#areas">Áreas de atuação</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+  </div>
+</header>
+
+<style>
+.hero{padding-block:clamp(32px,5vw,64px) 0;text-align:center}
+.hero img{width:min(560px,86vw);margin:0 auto;animation:rise 1.2s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.hero p{max-width:640px;margin:22px auto 0;color:var(--soft);font-size:18px}
+.mast{margin-top:clamp(28px,4vw,44px);border-block:1px solid var(--gold);padding-block:10px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 18px;font-size:16px;color:var(--bronze)}
+.mast span{white-space:nowrap}
+</style>
+<main id="inicio">
+<section class="hero wrap" id="topo">
+  <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Francielli Tambosetti, Advogada, OAB/SC 77.010</h1>
+  <img src="logo.png" alt="Francielli Tambosetti — Advogada — OAB/SC 77010">
+  <p>Boletim jurídico diário com as mudanças na legislação e as decisões do STF e do STJ que importam para famílias, heranças, empresas e contribuintes.</p>
+  <div class="mast sc"><span>Boletim jurídico</span><span id="edicao">Edição nº 1</span><span id="hoje"></span></div>
+</section>
+
+<style>
+.board{padding-block:clamp(24px,3vw,40px) clamp(36px,5vw,64px)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer;font-size:16px}
+.chip[aria-pressed=true]{background:var(--bronze);border-color:var(--bronze);color:var(--bg)}
+.search{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:44px;width:min(320px,100%)}
+.search input{border:0;background:none;outline:none;font-size:16px;padding:10px 0;width:100%}
+.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.lead{cursor:pointer;text-decoration:none;color:inherit;display:block}
+.lead .tag{margin-bottom:10px}
+.lead h2{font-size:clamp(30px,3.6vw,46px);line-height:1.06}
+.lead p{font-size:19px;color:var(--soft);margin:16px 0 0}
+.lead .gem{height:clamp(140px,18vw,210px);margin-bottom:22px;background:var(--tint);border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;position:relative}
+.lead .gem svg{position:absolute;inset:0;width:100%;height:100%}
+.more{color:var(--bronze);margin-top:14px;display:inline-block}
+.tag{display:flex;gap:10px;flex-wrap:wrap;font-size:15px;color:var(--bronze)}
+.tag i{font-style:normal;color:var(--soft)}
+.side h3{font-size:22px;border-bottom:1px solid var(--gold);padding-bottom:8px;margin-bottom:4px}
+.item{display:block;text-decoration:none;color:inherit;padding:16px 0;border-bottom:1px solid var(--line)}
+.item b{display:block;font:500 20px/1.2 "EB Garamond",serif;color:var(--ink);margin-top:4px}
+.item:hover b{color:var(--bronze)}
+.empty{padding:30px 0;color:var(--soft)}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="board wrap" id="boletim" aria-label="Boletim jurídico">
+  <div class="tools">
+    <div class="chips" id="chips" role="group" aria-label="Filtrar por área"></div>
+    <label class="search"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Buscar no boletim</span><input id="q" type="search" placeholder="Buscar no boletim"></label>
+  </div>
+  <div class="grid">
+    <div id="lead"></div>
+    <aside class="side"><h3>Mais publicações</h3><div id="list"></div></aside>
+  </div>
+</section>
+
+<style>
+.areas{background:var(--tint);border-block:1px solid var(--line)}
+.areas .wrap{padding-block:clamp(40px,5vw,72px)}
+.areas h2,.sobre h2,.contato h2{font-size:clamp(32px,3.4vw,42px)}
+.ag{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border-top:1px solid var(--gold)}
+.ag div{padding:22px 22px 24px 0;border-bottom:1px solid var(--line)}
+.ag div:not(:nth-child(3n+1)){padding-left:22px;border-left:1px solid var(--line)}
+.ag h3{font-size:24px;margin-bottom:8px}
+.ag p{margin:0;color:var(--soft);font-size:16px}
+@media(max-width:820px){.ag{grid-template-columns:minmax(0,1fr)}.ag div,.ag div:not(:nth-child(3n+1)){padding:18px 0;border-left:0}}
+</style>
+<section class="areas" id="areas">
+  <div class="wrap">
+    <h2>Áreas de atuação</h2>
+    <div class="ag">
+      <div><h3>Família</h3><p>Divórcio, união estável, guarda, convivência, alimentos e acordos, judiciais ou em cartório.</p></div>
+      <div><h3>Sucessões e patrimônio</h3><p>Inventário judicial e extrajudicial, partilha, testamento e planejamento sucessório.</p></div>
+      <div><h3>Tributário</h3><p>Orientação sobre a reforma tributária, defesas administrativas e regularização fiscal.</p></div>
+      <div><h3>Empresarial</h3><p>Contratos societários, organização de empresas, cobranças e recuperação de créditos.</p></div>
+      <div><h3>Cível e contratos</h3><p>Elaboração e revisão de contratos, locações, indenizações e execuções.</p></div>
+      <div><h3>Consumidor e bancário</h3><p>Cobranças indevidas, contratos bancários, revisão de dívidas e defesa em execuções.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sobre .wrap{padding-block:clamp(40px,5vw,72px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,4vw,56px);align-items:start}
+.sobre img{width:min(260px,70%);margin-top:6px}
+.sobre p{margin:0 0 14px;max-width:66ch}
+@media(max-width:820px){.sobre .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sobre" id="sobre">
+  <div class="wrap">
+    <div><h2>Sobre</h2><img src="marca.png" alt="" style="margin-top:22px"></div>
+    <div>
+      <p>Sou <strong>Francielli Tambosetti</strong>, advogada inscrita na OAB/SC sob o nº 77.010, com escritório em Balneário Camboriú/SC. Atuo em direito de família e sucessões, cível e contratos, consumidor, bancário, tributário e empresarial.</p>
+      <p>Meu trabalho parte de uma conversa franca: entender o problema por inteiro, explicar os caminhos possíveis com seus riscos e custos, e só então escolher a estratégia. Sempre que um acordo resolve melhor, é por ele que começo.</p>
+      <p>Este boletim é publicado diariamente para que clientes e leitores acompanhem, em linguagem clara, o que muda nas leis e nos tribunais superiores.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.contato{background:var(--tint);border-top:1px solid var(--line)}
+.contato .wrap{padding-block:clamp(40px,5vw,72px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.contato p{color:var(--soft);margin:14px 0 0;max-width:52ch}
+.cl{display:grid;gap:14px}
+.cl a,.cl div{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid var(--line);background:var(--bg);text-decoration:none;color:var(--ink);min-height:56px}
+.cl a:hover{border-color:var(--gold)}
+.cl svg{flex:none;width:24px;height:24px;color:var(--gold)}
+.cl span{overflow-wrap:anywhere}
+.cl small{display:block;color:var(--soft);font-size:14px}
+@media(max-width:820px){.contato .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div><h2>Contato</h2><p>Atendimento com hora marcada, presencial em Balneário Camboriú ou on-line para todo o Brasil.</p></div>
+    <div class="cl">
+      <a href="https://wa.me/5547999070370"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8a5 5 0 0 1-2.2-2.2l.8-1-1-2z" fill="currentColor" stroke="none"/></svg><span>(47) 99907-0370<small>WhatsApp</small></span></a>
+      <a href="mailto:franciellitambosetti@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5.5" width="18" height="13" rx="1"/><path d="M3.5 6l8.5 7 8.5-7"/></svg><span>franciellitambosetti@gmail.com<small>E-mail</small></span></a>
+      <a href="https://www.instagram.com/franciellitambosetti/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg><span>@franciellitambosetti<small>Instagram</small></span></a>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Rua 2400, nº 493 · Balneário Camboriú/SC · CEP 88330-414<small>Escritório</small></span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+.art{padding-block:clamp(28px,4vw,56px) clamp(40px,5vw,72px)}
+.art .col{max-width:760px;margin:0 auto}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none}
+.art h1{font-size:clamp(32px,4.4vw,50px);line-height:1.05;margin:14px 0 16px}
+.art .by{color:var(--soft);font-size:16px;padding-bottom:18px;border-bottom:1px solid var(--gold);margin-bottom:26px}
+.art .lede{font-size:20px;color:var(--soft);margin:0 0 22px}
+.art h2{font-size:28px;margin:34px 0 10px}
+.art p{margin:0 0 14px;text-align:justify;hyphens:auto}
+.art ul{margin:0 0 16px;padding-left:22px}
+.art li{margin-bottom:8px}
+.art li::marker{color:var(--gold)}
+.src{margin-top:34px;padding:18px 20px;background:var(--tint);border:1px solid var(--line);font-size:15px}
+.src h3{font-size:20px;margin-bottom:8px}
+.src a{overflow-wrap:anywhere}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid var(--bronze);background:var(--bg);color:var(--bronze);text-decoration:none;cursor:pointer;font-size:16px}
+.btn.solid{background:var(--bronze);color:var(--bg)}
+</style>
+<article class="art wrap" id="artigo" hidden></article>
+
+<style>
+.foot{border-top:1px solid var(--gold);padding-block:28px 36px;text-align:center;font-size:15px;color:var(--soft)}
+.foot .rule{max-width:520px;margin:0 auto 12px;font-size:18px}
+.foot p{margin:6px auto;max-width:760px}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <div class="rule sc">Francielli Tambosetti · Advogada</div>
+    <p>(47) 99907-0370 &nbsp;|&nbsp; Rua 2400, nº 493 – Balneário Camboriú/SC – CEP 88330-414 &nbsp;|&nbsp; franciellitambosetti@gmail.com</p>
+    <p>OAB/SC 77.010. Conteúdo de caráter exclusivamente informativo, nos termos do Provimento nº 205/2021 do Conselho Federal da OAB. As publicações não substituem a análise do caso concreto por profissional habilitado.</p>
+  </div>
+</footer>
+
+<script src="posts.js"></script>
+<script>
+{
+const P = (window.POSTS || []).slice().sort((a, b) => b.data.localeCompare(a.data));
+const AREAS = ["Todas", "Tributário", "Família", "Sucessões", "Empresarial", "STF", "STJ"];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const fmt = (d, long) => { const [y,m,dd] = d.split("-").map(Number); return new Date(y, m-1, dd).toLocaleDateString("pt-BR", long ? {weekday:"long", day:"numeric", month:"long", year:"numeric"} : {day:"numeric", month:"long", year:"numeric"}); };
+const datas = [...new Set(P.map(p => p.data))];
+let area = "Todas", q = "";
+
+const now = new Date();
+document.getElementById("hoje").textContent = now.toLocaleDateString("pt-BR", {weekday:"long", day:"numeric", month:"long", year:"numeric"});
+document.getElementById("edicao").textContent = "Edição nº " + Math.max(1, datas.length) + " · " + P.length + " publicações";
+
+const chips = document.getElementById("chips");
+chips.innerHTML = AREAS.map(a => `<button class="chip" type="button" data-a="${esc(a)}" aria-pressed="${a === area}">${esc(a)}</button>`).join("");
+chips.addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; area = b.dataset.a; chips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.a === area)); render(); });
+document.getElementById("q").addEventListener("input", e => { q = e.target.value.trim().toLowerCase(); render(); });
+
+const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const tagline = p => `<div class="tag sc">${p.tags.map(esc).join(" · ")}<i>${esc(fmt(p.data))}</i></div>`;
+
+function gem(seed) {
+  let s = 0; for (const c of seed) s = (s * 31 + c.charCodeAt(0)) % 2147483647 || 7;
+  const r = () => (s = s * 16807 % 2147483647) / 2147483647;
+  let out = "";
+  for (let i = 0; i < 14; i++) {
+    const x = r() * 1000, y = r() * 300, w = 40 + r() * 90, o = (0.15 + r() * 0.35).toFixed(2);
+    out += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) scale(${(w/100).toFixed(2)})" opacity="${o}"><use href="#dia"/></g>`;
+  }
+  return `<svg viewBox="0 0 1000 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#9c7526"/><stop offset=".5" stop-color="#e3c46f"/><stop offset="1" stop-color="#9c7526"/></linearGradient><g id="dia" fill="none" stroke="url(#g)" stroke-width="2.4"><path d="M-50-22h100l26 26-76 60-76-60z"/><path d="M-76 4h152M-24-22l-10 26 34 60 34-60-10-26M-50-22l16 26M50-22l-16 26"/></g></defs>${out}</svg>`;
+}
+
+function render() {
+  const list = P.filter(p => (area === "Todas" || p.tags.includes(area)) && (!q || norm(p.titulo + " " + p.resumo + " " + p.corpo.join(" ")).includes(norm(q))));
+  const L = document.getElementById("lead"), S = document.getElementById("list");
+  if (!list.length) { L.innerHTML = `<p class="empty">Nenhuma publicação encontrada para esse filtro.</p>`; S.innerHTML = ""; return; }
+  const p = list[0];
+  L.innerHTML = `<a class="lead" href="#a-${esc(p.id)}"><div class="gem">${gem(p.id)}</div>${tagline(p)}<h2>${esc(p.titulo)}</h2><p>${esc(p.resumo)}</p><span class="more">Ler a publicação completa</span></a>`;
+  S.innerHTML = list.slice(1).map(x => `<a class="item" href="#a-${esc(x.id)}">${tagline(x)}<b>${esc(x.titulo)}</b></a>`).join("") || `<p class="empty">Não há outras publicações neste filtro.</p>`;
+}
+
+function body(lines) {
+  let h = "", ul = false;
+  for (const l of lines) {
+    if (l.startsWith("- ")) { if (!ul) { h += "<ul>"; ul = true; } h += `<li>${esc(l.slice(2))}</li>`; continue; }
+    if (ul) { h += "</ul>"; ul = false; }
+    h += l.startsWith("## ") ? `<h2>${esc(l.slice(3))}</h2>` : `<p>${esc(l)}</p>`;
+  }
+  return h + (ul ? "</ul>" : "");
+}
+
+const main = document.getElementById("inicio"), art = document.getElementById("artigo");
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const p = h.startsWith("a-") && P.find(x => x.id === h.slice(2));
+  if (p) {
+    const rel = P.filter(x => x.id !== p.id && x.tags.some(t => p.tags.includes(t))).slice(0, 3);
+    art.innerHTML = `<div class="col"><a class="back" href="#boletim">← Voltar ao boletim</a>${tagline(p)}<h1>${esc(p.titulo)}</h1><div class="by">Por Francielli Tambosetti, advogada, OAB/SC 77.010 · ${esc(fmt(p.data, true))}</div><p class="lede">${esc(p.resumo)}</p>${body(p.corpo)}<div class="src"><h3>Fontes</h3>${p.fontes.map(f => `<div><a href="${esc(f.u)}">${esc(f.t)}</a></div>`).join("")}</div><p class="note">Texto informativo. Cada situação exige análise individual antes de qualquer decisão.</p><div class="acts"><a class="btn solid" href="https://wa.me/5547999070370">Falar com a advogada</a><button class="btn" type="button" id="copy">Copiar link</button></div>${rel.length ? `<div style="margin-top:40px"><h3 style="font-size:22px;border-bottom:1px solid var(--gold);padding-bottom:8px">Leia também</h3>${rel.map(x => `<a class="item" href="#a-${esc(x.id)}">${tagline(x)}<b>${esc(x.titulo)}</b></a>`).join("")}</div>` : ""}</div>`;
+    main.hidden = true; art.hidden = false; window.scrollTo(0, 0);
+    document.title = p.titulo + " · Francielli Tambosetti";
+    document.getElementById("copy").addEventListener("click", async e => { try { await navigator.clipboard.writeText(location.href); e.target.textContent = "Link copiado"; } catch (err) { e.target.textContent = "Copie o endereço da página"; } });
+  } else {
+    art.hidden = true; main.hidden = false; document.title = "Francielli Tambosetti Advogada";
+    const t = h && document.getElementById(h); if (t) t.scrollIntoView();
+  }
+}
+window.addEventListener("hashchange", route);
+render(); route();
+}
+</script>
+</body>
+</html>
