@@ -3,6 +3,78 @@
    As novas publicações entram no INÍCIO da lista. */
 window.POSTS = [
 {
+  id: "simples-cancelamento-20-dezembro-cbs-ibs",
+  data: "2026-12-18",
+  tags: ["Tributário", "STF"],
+  titulo: "Simples Nacional: prazo para cancelar opções de 2027 termina neste domingo, 20 de dezembro",
+  resumo: "O cancelamento não tem volta. No STF, já há maioria contra o adiamento da reforma tributária, e a Receita deu mais prazo para pagar a CBS e o IBS no primeiro ano.",
+  corpo: [
+    "A semana trouxe três definições para quem tem empresa: um prazo que vence no domingo, uma posição do Supremo Tribunal Federal sobre o calendário da reforma tributária e novas datas de pagamento para a CBS (Contribuição sobre Bens e Serviços) e o IBS (Imposto sobre Bens e Serviços).",
+    "## O que vence em 20 de dezembro",
+    "Segundo a Receita Federal, termina neste domingo o prazo para cancelar duas opções diferentes, que não devem ser confundidas:",
+    "- Opção pelo Simples Nacional para 2027: define se a empresa estará no regime no próximo ano.",
+    "- Opção pelo regime regular do IBS e da CBS no primeiro semestre de 2027, o chamado Simples Híbrido: nela, a empresa segue no Simples, mas recolhe os dois tributos fora do DAS.",
+    "Quem cancela apenas a segunda opção não sai do Simples: volta a recolher IBS e CBS dentro do DAS. Quem quer manter as escolhas já feitas não precisa fazer nada.",
+    "O ponto de atenção é que o cancelamento é irretratável. Feito o pedido, não é possível optar de novo para o mesmo período. A regra está na Resolução CGSN nº 194/2026.",
+    "## STF: maioria contra o adiamento",
+    "Em 16 de dezembro, o ministro Dias Toffoli negou os pedidos de liminar para adiar a cobrança da CBS e do IBS, prevista para 1º de janeiro de 2027. As ações são a ADI 8053, proposta por CNA, CNC e CNT, e a ADI 8071, da Confederação Nacional de Serviços.",
+    "No dia 17, o Plenário virtual formou maioria para confirmar a decisão, com encerramento da sessão previsto para as 12h de 18 de dezembro. É uma decisão provisória: o mérito das ações ainda será julgado. Até lá, o calendário continua valendo.",
+    "## Mais prazo para pagar em 2027",
+    "O Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026, criou um regime transitório para os meses de janeiro a outubro de 2027. Em linhas gerais:",
+    "- CBS de janeiro a maio: valor estimado até o último dia útil do mês seguinte e saldo definitivo até o último dia útil do segundo mês seguinte.",
+    "- IBS de janeiro a março: saldo até o último dia útil de abril de 2027. Em abril e maio, vale a mesma regra da CBS.",
+    "- CBS e IBS de junho a outubro: o valor estimado segue no último dia útil do mês seguinte e o saldo definitivo passa a vencer no dia 15 do segundo mês seguinte.",
+    "Quem quita todo o saldo até o último dia útil do mês seguinte ao da apuração fica dispensado de calcular e recolher a estimativa. O ato não muda alíquotas nem a forma de cálculo e não se aplica à importação de bens materiais. A notícia da Receita não trata do recolhimento pelo DAS, de modo que a empresa do Simples deve confirmar suas datas com o contador.",
+    "## O que fazer agora",
+    "- Verificar no Portal do Simples Nacional quais opções foram registradas em nome da empresa.",
+    "- Refazer a conta com o contador antes de domingo, sobretudo se os principais clientes forem empresas que aproveitam créditos de IBS e CBS.",
+    "- Não deixar para a última hora: o serviço no gov.br exige conta de nível prata ou ouro.",
+    "- Se houver cancelamento, guardar o comprovante.",
+    "- Para 2027, ajustar o fluxo de caixa às novas datas e revisar contratos que tratem de preço e tributos."
+  ],
+  fontes: [
+    { t: "Receita Federal — Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro (15/12/2026)", u: "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro" },
+    { t: "Receita Federal — Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027 (16/12/2026)", u: "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027" },
+    { t: "STF — Relator rejeita pedido para adiar cobrança de novos tributos sobre consumo a partir de janeiro de 2027 (16/12/2026)", u: "https://noticias.stf.jus.br/postsnoticias/relator-rejeita-pedido-para-adiar-cobranca-de-novos-tributos-sobre-consumo-a-partir-de-janeiro-de-2027/" },
+    { t: "ConJur — STF forma maioria para manter o cronograma de implementação da reforma tributária (17/12/2026)", u: "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/" }
+  ]
+},
+{
+  id: "stj-pensao-intimacao-whatsapp-prisao",
+  data: "2026-12-18",
+  tags: ["Família", "STJ"],
+  titulo: "Pensão alimentícia: intimação só por WhatsApp não autoriza prisão civil, reafirma STJ",
+  resumo: "A Quarta Turma revogou ordem de prisão porque o devedor não foi intimado pessoalmente. A dívida continua existindo, e a decisão interessa tanto a quem deve quanto a quem cobra.",
+  corpo: [
+    "A Quarta Turma do Superior Tribunal de Justiça decidiu, por unanimidade, que a intimação do devedor de pensão alimentícia feita exclusivamente por aplicativo de mensagens, como o WhatsApp, não serve de base para a prisão civil. O julgamento ocorreu em 17 de novembro de 2026 e foi divulgado pelo tribunal em 14 de dezembro. O relator foi o ministro Raul Araújo. O número do processo não foi divulgado, por segredo judicial.",
+    "## O caso",
+    "A Justiça da Paraíba havia mantido a ordem de prisão por entender que o devedor sabia da cobrança e chegou a se manifestar no processo. O STJ deu provimento ao recurso em habeas corpus e revogou a ordem.",
+    "O fundamento está no art. 528 do Código de Processo Civil, que exige intimação pessoal para que o devedor, em três dias, pague, prove que pagou ou justifique a impossibilidade de pagar. Segundo o relator, as Resoluções 354/2020 e 455/2022 do CNJ, que tratam de comunicação eletrônica, não dispensam a intimação pessoal por oficial de justiça quando a consequência pode ser a prisão.",
+    "Não é um entendimento isolado: em janeiro de 2026, o tribunal já havia divulgado decisão da mesma Turma no mesmo sentido.",
+    "## Outros dois pontos da decisão",
+    "- Justificativa: o devedor pode demonstrar, na própria execução, dificuldade financeira surgida depois da fixação da pensão, e o juiz deve examinar essa prova.",
+    "- Prazo: foi considerada ilegal a prisão fixada no máximo de 90 dias sem explicação para superar o mínimo legal de 30 dias.",
+    "## O que a decisão não diz",
+    "A dívida não desaparece. Reconhecer uma impossibilidade momentânea pode afastar a prisão por um período, mas não reduz o valor da pensão nem extingue a obrigação. Para mudar o valor, é preciso ação própria.",
+    "Também não significa que toda comunicação por WhatsApp seja inválida. O que se decidiu foi que ela, sozinha, não sustenta a prisão civil.",
+    "## Para quem cobra a pensão",
+    "- Informar no processo endereços atualizados do devedor, inclusive o de trabalho, para viabilizar a intimação por oficial de justiça.",
+    "- Conferir como a intimação foi feita antes de pedir a prisão. Corrigir cedo evita perder meses com uma ordem que pode ser anulada.",
+    "- Lembrar que o rito da prisão alcança até as três prestações anteriores ao ajuizamento e as que vencerem no curso do processo. Parcelas mais antigas são cobradas por outros meios, como a penhora.",
+    "## Para quem deve a pensão",
+    "- Não ignorar a mensagem: procurar orientação logo, porque a cobrança segue e a intimação pode ser refeita.",
+    "- Reunir provas de renda, desemprego ou doença e apresentar a justificativa dentro do prazo de três dias.",
+    "- Se a mudança de renda for duradoura, avaliar a ação revisional. Deixar de pagar por conta própria não altera o valor devido.",
+    "Cada execução tem particularidades, e a orientação depende da análise do processo."
+  ],
+  fontes: [
+    { t: "STJ — Intimação do devedor de alimentos apenas por WhatsApp não autoriza prisão civil (14/12/2026)", u: "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/14122026-intimacao-do-devedor-de-alimentos-apenas-por-whatsapp-nao-autoriza-prisao-civil.aspx" },
+    { t: "ConJur — Intimação apenas por WhatsApp não autoriza prisão civil por dívida de pensão (15/12/2026)", u: "https://conjur.com.br/2026-dez-15/intimacao-por-whatsapp-nao-autoriza-prisao-por-divida-de-pensao/" },
+    { t: "STJ — Quarta Turma invalida prisão de devedor de alimentos intimado pelo WhatsApp (28/01/2026)", u: "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/28012026-quarta-turma-invalida-prisao-de-devedor-de-alimentos-intimado-pelo-whatsapp.aspx" },
+    { t: "Planalto — Código de Processo Civil, art. 528 (Lei 13.105/2015)", u: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm" }
+  ]
+},
+{
   id: "reforma-tributaria-2027",
   data: "2026-12-04",
   tags: ["Tributário"],
