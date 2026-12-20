@@ -7,7 +7,7 @@ window.POSTS = [
   data: "2026-12-18",
   tags: ["Tributário", "STF"],
   titulo: "Simples Nacional: prazo para cancelar opções de 2027 termina neste domingo, 20 de dezembro",
-  resumo: "O cancelamento não tem volta. No STF, já há maioria contra o adiamento da reforma tributária, e a Receita deu mais prazo para pagar a CBS e o IBS no primeiro ano.",
+  resumo: "O cancelamento não tem volta. O STF manteve o início da reforma tributária em 1º de janeiro, mas o governo propõe adiar para março. A Receita também deu mais prazo para pagar a CBS e o IBS em 2027.",
   corpo: [
     "A semana trouxe três definições para quem tem empresa: um prazo que vence no domingo, uma posição do Supremo Tribunal Federal sobre o calendário da reforma tributária e novas datas de pagamento para a CBS (Contribuição sobre Bens e Serviços) e o IBS (Imposto sobre Bens e Serviços).",
     "## O que vence em 20 de dezembro",
@@ -16,9 +16,9 @@ window.POSTS = [
     "- Opção pelo regime regular do IBS e da CBS no primeiro semestre de 2027, o chamado Simples Híbrido: nela, a empresa segue no Simples, mas recolhe os dois tributos fora do DAS.",
     "Quem cancela apenas a segunda opção não sai do Simples: volta a recolher IBS e CBS dentro do DAS. Quem quer manter as escolhas já feitas não precisa fazer nada.",
     "O ponto de atenção é que o cancelamento é irretratável. Feito o pedido, não é possível optar de novo para o mesmo período. A regra está na Resolução CGSN nº 194/2026.",
-    "## STF: maioria contra o adiamento",
+    "## STF mantém o calendário, e governo propõe adiamento",
     "Em 16 de dezembro, o ministro Dias Toffoli negou os pedidos de liminar para adiar a cobrança da CBS e do IBS, prevista para 1º de janeiro de 2027. As ações são a ADI 8053, proposta por CNA, CNC e CNT, e a ADI 8071, da Confederação Nacional de Serviços.",
-    "No dia 17, o Plenário virtual formou maioria para confirmar a decisão, com encerramento da sessão previsto para as 12h de 18 de dezembro. É uma decisão provisória: o mérito das ações ainda será julgado. Até lá, o calendário continua valendo.",
+    "Em 18 de dezembro, o Plenário virtual confirmou a decisão por 7 votos a 3. No dia seguinte, o Ministério da Fazenda, a Advocacia-Geral da União e o Comitê Gestor do IBS anunciaram que vão propor ao STF um acordo para iniciar a cobrança em 1º de março de 2027. Enquanto o acordo não for aprovado pelo tribunal, continua valendo a data de 1º de janeiro.",
     "## Mais prazo para pagar em 2027",
     "O Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026, criou um regime transitório para os meses de janeiro a outubro de 2027. Em linhas gerais:",
     "- CBS de janeiro a maio: valor estimado até o último dia útil do mês seguinte e saldo definitivo até o último dia útil do segundo mês seguinte.",
@@ -36,7 +36,8 @@ window.POSTS = [
     { t: "Receita Federal — Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro (15/12/2026)", u: "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro" },
     { t: "Receita Federal — Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027 (16/12/2026)", u: "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027" },
     { t: "STF — Relator rejeita pedido para adiar cobrança de novos tributos sobre consumo a partir de janeiro de 2027 (16/12/2026)", u: "https://noticias.stf.jus.br/postsnoticias/relator-rejeita-pedido-para-adiar-cobranca-de-novos-tributos-sobre-consumo-a-partir-de-janeiro-de-2027/" },
-    { t: "ConJur — STF forma maioria para manter o cronograma de implementação da reforma tributária (17/12/2026)", u: "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/" }
+    { t: "ConJur — Supremo conclui julgamento e mantém cronograma da reforma tributária (18/12/2026)", u: "https://conjur.com.br/2026-dez-18/stf-conclui-julgamento-e-mantem-cronograma-da-reforma-tributaria/" },
+    { t: "ConJur — Governo vai propor ao STF adiar início da reforma tributária para março (19/12/2026)", u: "https://conjur.com.br/2026-dez-19/governo-vai-propor-ao-stf-adiar-inicio-da-reforma-triutaria-para-marco/" }
   ]
 },
 {
